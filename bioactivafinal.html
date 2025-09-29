@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BioActiva - Proyecto Completo</title>
+<style>
+  body {font-family: Tahoma, Georgia, Arial, sans-serif; margin:0; background:#f7fdfd; color:#222;}
+  header{background:#C1D9D9; padding:20px; text-align:center;}
+  nav{background:#9AC1C1; padding:10px; text-align:center; position:sticky; top:0;}
+  nav a{color:white; margin:0 12px; text-decoration:none; font-weight:bold;}
+  section{background:white; margin:16px auto; padding:18px; border-radius:10px; max-width:1000px;}
+  h1,h2{color:#137c78;}
+  h2{display:inline-block; padding-bottom:6px; border-bottom:4px solid #D3EBEB;}
+  h3{margin-top:12px; color:#137c78; border-bottom:3px solid #D3EBEB; display:inline-block;}
+  .imagen{text-align:center; margin:14px 0;}
+  img{max-width:100%; border-radius:8px;}
+  iframe{display:block; margin:14px auto; max-width:100%; border-radius:8px;}
+  .grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px;}
+  footer{background:#D3EBEB; color:#05514a; text-align:center; padding:12px; margin-top:18px;}
+  table{width:100%; border-collapse:collapse; margin-top:10px;}
+  th,td{border:1px solid #ccc; padding:8px; text-align:center;}
+  form{margin-top:20px; text-align:center;}
+  textarea{width:90%; max-width:600px; height:100px; margin-bottom:10px;}
+</style>
+</head>
+<body>
+<header>
+  <h1>BioActiva - Grupo 8 (Full-Vital)</h1>
+  <p>Proyecto de Biología - 9° Grado</p>
+</header>
+<nav>
+  <a href="#vitaminas">Qué son las Vitaminas</a>
+  <a href="#importancia">Importancia</a>
+  <a href="#galeria">Galería</a>
+  <a href="#reto">Reto Vitamínico</a>
+  <a href="#actividades">Actividades</a>
+</nav>
+
+<section id="vitaminas">
+  <h2>¿Qué son las vitaminas?</h2>
+  <p>Las vitaminas son compuestos orgánicos esenciales que el cuerpo necesita en pequeñas cantidades para funcionar correctamente, ya que participan en procesos vitales como el metabolismo, la producción de energía, el crecimiento, la reparación de tejidos y el fortalecimiento del sistema inmunológico; dado que la mayoría no puede ser producida por el organismo, deben obtenerse a través de los alimentos, y tanto su deficiencia como su exceso pueden causar problemas de salud, por lo que una alimentación equilibrada y variada es fundamental para asegurar el correcto funcionamiento de órganos, tejidos y sistemas, mantener la salud general y prevenir enfermedades.</p>
+  <div class="imagen">
+    <img src="https://anadi.es/wp-content/uploads/2025/03/RUEDA-DE-VITAMINAS-1-scaled.jpg" alt="Rueda de vitaminas">
+  </div>
+
+  <!-- Video insertado debajo de ¿Qué son las vitaminas? -->
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/R3gJHEHcfZ4?si=bl3JNl7s_AiV_ZoK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+  <!-- Formulario -->
+  <form>
+    <label for="aprendizaje"><strong>¿Qué aprendiste de las vitaminas?</strong></label><br>
+    <textarea id="aprendizaje" name="aprendizaje" placeholder="Escribe tu respuesta aquí..."></textarea><br>
+    <button type="submit">Enviar</button>
+  </form>
+
+  <h3>Liposolubles</h3>
+  <ul>
+    <li>Vitamina A (retinol) – importante para la visión y el sistema inmune.</li>
+    <li>Vitamina D (calciferol) – regula el calcio y fósforo para huesos fuertes.</li>
+    <li>Vitamina E (tocoferol) – antioxidante que protege las células.</li>
+    <li>Vitamina K (filoquinona) – esencial para la coagulación sanguínea.</li>
+  </ul>
+
+  <h3>Hidrosolubles</h3>
+  <ul>
+    <li>B1 (tiamina): Participa en la producción de energía y el funcionamiento del sistema nervioso y muscular. Se encuentra en cereales integrales, legumbres y carne de cerdo.</li>
+    <li>B2 (riboflavina): Interviene en el metabolismo de carbohidratos, grasas y proteínas, y contribuye a la salud de la piel y los ojos. Presente en lácteos, huevos y vegetales verdes.</li>
+    <li>B3 (niacina): Participa en la producción de energía y en la síntesis de hormonas. Se encuentra en carnes, pescados y frutos secos.</li>
+    <li>B6 (piridoxina): Interviene en la síntesis de neurotransmisores y en el metabolismo de aminoácidos. Presente en plátano, pollo, pescado y cereales.</li>
+    <li>B12 (cobalamina): Fundamental para la formación de glóbulos rojos y el mantenimiento del sistema nervioso. Se encuentra en carnes, huevos y lácteos.</li>
+    <li>Ácido fólico: Esencial para la síntesis de ADN y la división celular, muy importante durante el embarazo. Presente en vegetales de hoja verde, legumbres y frutas.</li>
+    <li>Vitamina C (ácido ascórbico): Potente antioxidante que protege las células frente al daño oxidativo. Favorece la formación de colágeno, mantiene piel, vasos sanguíneos y tejidos conectivos saludables. Ayuda en la cicatrización de heridas y mejora la absorción de hierro proveniente de los alimentos vegetales. Fortalece el sistema inmunológico. Se encuentra principalmente en cítricos, pimientos, kiwi, fresas y otros frutos.</li>
+  </ul>
+</section>
+
+<section id="importancia">
+  <h2>Importancia en la salud</h2>
+  <p>Las vitaminas son esenciales para la salud porque regulan procesos vitales del organismo: favorecen el metabolismo al transformar los alimentos en energía, fortalecen el sistema inmunológico, contribuyen al crecimiento y desarrollo, mantienen huesos y dientes fuertes, protegen las células del daño oxidativo y aseguran el correcto funcionamiento de órganos y sistemas como la visión, la coagulación sanguínea y el sistema nervioso; en conjunto, permiten que el cuerpo se mantenga sano y previenen enfermedades asociadas a su deficiencia.</p>
+</section>
+
+<section id="galeria">
+  <h2>Galería</h2>
+  <div class="grid">
+    <img src="https://revistaleterago.com/wp-content/uploads/2024/04/Vitamin.png" alt="Vitaminas 1">
+    <img src="https://pbs.twimg.com/media/DrbtsuEX4AA0b6N.jpg" alt="Vitaminas 2">
+  </div>
+</section>
+
+<section id="reto">
+  <h2>Reto Vitamínico</h2>
+  <p><strong>Pregunta de investigación:</strong><br>¿En qué medida la temperatura de almacenamiento (4 °C, 22 °C y 35 °C) influye en la concentración de vitamina C en el jugo de naranja (Citrus sinensis)?</p>
+  <p><strong>Hipótesis:</strong><br>Si aumenta la temperatura de almacenamiento del jugo, entonces la concentración de vitamina C disminuirá más rápidamente. Por lo tanto, las muestras conservadas a 35 °C tendrán menor contenido de vitamina C que las almacenadas a 22 °C, y a su vez las de 4 °C conservarán la mayor cantidad de vitamina C.</p>
+  <h3>Variables</h3>
+  <table>
+    <tr><th>Variable Independiente</th><th>Variable Dependiente</th><th>Variables Controladas</th></tr>
+    <tr><td>Temperatura de almacenamiento (4 °C, 22 °C, 35 °C)</td><td>Concentración de vitamina C en el jugo de naranja</td><td>Variedad y madurez de naranjas, tipo y tamaño de envase, volumen de jugo por muestra, tiempo de almacenamiento, método de titulación</td></tr>
+  </table>
+  <h3>Materiales</h3>
+  <ul>
+    <li>Yodo</li><li>Almidón (maicena)</li><li>8 naranjas maduras para jugo</li><li>3 vasos precipitados de 50.0 mL</li><li>1 vaso precipitado de 1 L</li><li>1 pipeta graduada</li><li>3 termómetros</li><li>1 cooler de 30 × 20 × 22 cm</li><li>1 microondas</li><li>1 cronómetro</li><li>9 stickers de 2 × 1 cm</li><li>1 bureta de 50 mL</li><li>1 soporte universal con pinza</li><li>1 varilla de vidrio</li><li>5 pedazos de papel toalla</li><li>4 guantes de látex</li><li>1 probeta</li><li>1 lápiz</li><li>1 refrigeradora</li>
+  </ul>
+  <h3>Procedimiento (mejorado y ordenado)</h3>
+  <ul>
+    <li>Exprimir las 8 naranjas y mezclar bien el jugo obtenido.</li>
+    <li>Medir 50.0 mL con la probeta y distribuir en 9 vasos de plástico iguales.</li>
+    <li>Etiquetar los vasos con stickers de colores y dividirlos en tres grupos: 4 °C, 22 °C y 35 °C.</li>
+    <li>Colocar un termómetro en cada grupo para verificar la temperatura.</li>
+    <li>Realizar mediciones de vitamina C por titulación a las 0 h, 12 h y 24 h.</li>
+    <li>Registrar los volúmenes de yodo consumido y compararlos entre temperaturas y tiempos.</li>
+  </ul>
+  <div class="imagen">
+    <img src="c1ad9cc3-8f39-4ac6-88b4-a8c830df3c80.png" alt="Reto Vitaminico Imagen">
+  </div>
+</section>
+
+<section id="actividades">
+  <h2>Actividades</h2>
+  <ul>
+    <li>Diseñar un afiche informativo sobre las vitaminas.</li>
+    <li>Hacer una maqueta de la doble hélice del ADN.</li>
+    <li>Preparar un resumen ilustrado del proceso de síntesis proteica.</li>
+  </ul>
+</section>
+
+<footer>
+  Proyecto escolar - Biología 9° Grado | Créditos: Imágenes y videos libres de derechos
+</footer>
+
+</body>
+</html>
